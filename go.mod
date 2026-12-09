@@ -3,7 +3,7 @@ module github.com/ahmojo/codex-claude-transfer
 go 1.23.0
 
 require (
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/mattn/go-isatty v0.0.24
 )
 
